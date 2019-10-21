@@ -17,6 +17,10 @@ From your existing Ubuntu 18.04 (Bionic) or 19.04 (Disco) system, perform the fo
 
 <sub>If you encounter errors, please refer to the [troubleshooting page](https://regolith-linux.org/troubleshooting.html) for help.</sub>
 
+## Upgrading Regolith
+
+Because Regolith is distributed as a PPA, your computer will automatically get the latest stable version.  However when upgrading between versions of Ubuntu, special care may be needed.  For upgrading to Ubuntu 19.10, please see [this HOWTO](https://github.com/regolith-linux/regolith-desktop/wiki/HowTo:-Upgrade-to-Ubuntu-19.10-(Eoan-Ermine)).
+
 ## Uninstallation of `regolith-desktop`
 
 If Regolith is not for you, simply follow these steps to remove it from your system:
