@@ -11,6 +11,6 @@
 [Upgrade to Ubuntu 19.10 (Eoan Ermine)](https://github.com/regolith-linux/regolith-desktop/wiki/HowTo:-Upgrade-to-Ubuntu-19.10-(Eoan-Ermine))<br>
 [Use i3 and Gnome without Regolith](https://github.com/regolith-linux/regolith-desktop/wiki/HowTo:-Use-i3-and-Gnome-without-Regolith)<br>
 
-[Keybindings](https://github.com/regolith-linux/regolith-desktop/wiki/Keybindings)
-[Contribute](https://github.com/regolith-linux/regolith-desktop/wiki/Contribute)
-[Policies](https://github.com/regolith-linux/regolith-desktop/wiki/Policies)
+[Keybindings](https://github.com/regolith-linux/regolith-desktop/wiki/Keybindings)<br>
+[Contribute](https://github.com/regolith-linux/regolith-desktop/wiki/Contribute)<br>
+[Policies](https://github.com/regolith-linux/regolith-desktop/wiki/Policies)<br>
