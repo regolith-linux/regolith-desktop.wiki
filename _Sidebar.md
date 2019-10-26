@@ -1,3 +1,8 @@
+**Project:**<br>
+[Keybindings](https://github.com/regolith-linux/regolith-desktop/wiki/Keybindings)<br>
+[Contribute](https://github.com/regolith-linux/regolith-desktop/wiki/Contribute)<br>
+[Policies](https://github.com/regolith-linux/regolith-desktop/wiki/Policies)<br>
+
 **Tutorials:**<br>
 [Add or change i3 Keybindings](https://github.com/regolith-linux/regolith-desktop/wiki/HowTo:-Add-or-change-i3-Keybindings)<br>
 [Add Stock Ubuntu Session to Login](https://github.com/regolith-linux/regolith-desktop/wiki/HowTo:-Add-Stock-Ubuntu-Session-to-Login)<br>
@@ -10,7 +15,3 @@
 [Stage your own version of the i3 configuration file](https://github.com/regolith-linux/regolith-desktop/wiki/HowTo:-Stage-your-own-version-of-the-i3-configuration-file)<br>
 [Upgrade to Ubuntu 19.10 (Eoan Ermine)](https://github.com/regolith-linux/regolith-desktop/wiki/HowTo:-Upgrade-to-Ubuntu-19.10-(Eoan-Ermine))<br>
 [Use i3 and Gnome without Regolith](https://github.com/regolith-linux/regolith-desktop/wiki/HowTo:-Use-i3-and-Gnome-without-Regolith)<br>
-
-[Keybindings](https://github.com/regolith-linux/regolith-desktop/wiki/Keybindings)<br>
-[Contribute](https://github.com/regolith-linux/regolith-desktop/wiki/Contribute)<br>
-[Policies](https://github.com/regolith-linux/regolith-desktop/wiki/Policies)<br>
