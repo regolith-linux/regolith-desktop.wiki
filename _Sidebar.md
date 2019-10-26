@@ -2,6 +2,11 @@
 [Keybindings](https://github.com/regolith-linux/regolith-desktop/wiki/Keybindings)<br>
 [Contribute](https://github.com/regolith-linux/regolith-desktop/wiki/Contribute)<br>
 [Policies](https://github.com/regolith-linux/regolith-desktop/wiki/Policies)<br>
+[Motivations](https://github.com/regolith-linux/regolith-desktop/wiki/Motivations)<br>
+[Getting Started](https://github.com/regolith-linux/regolith-desktop/wiki/Getting-Started)<br>
+[File an Issue](https://github.com/regolith-linux/regolith-desktop/wiki/File-an-Issue)<br>
+[Configure](https://github.com/regolith-linux/regolith-desktop/wiki/Configure)<br>
+[Troubleshooting](https://github.com/regolith-linux/regolith-desktop/wiki/Troubleshooting)<br>
 
 **Tutorials:**<br>
 [Add or change i3 Keybindings](https://github.com/regolith-linux/regolith-desktop/wiki/HowTo:-Add-or-change-i3-Keybindings)<br>
