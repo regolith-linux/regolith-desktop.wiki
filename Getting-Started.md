@@ -87,7 +87,7 @@ Win`-`?` key sequence.
 
 ## [Customizing Regolith](#copy-configs)
 
-This topic is covered in depth on the [Configuration page](/configure.html).
+This topic is covered in depth on the [Configuration page](https://github.com/regolith-linux/regolith-desktop/wiki/Configure).
 
 ## Digging Deeper
 
