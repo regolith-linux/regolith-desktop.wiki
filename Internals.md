@@ -20,6 +20,7 @@ Regolith is comprised of existing open source projects and some minor custom con
 Regolith is a set of Ubuntu packages distributed via two "Private Package Repositories" (PPA):
 
 | Repository | URL | Purpose |
+|---------|----------|------------------------|
 | [Regolith Stable](https://launchpad.net/~kgilmer/+archive/ubuntu/regolith-stable) | https://launchpad.net/~kgilmer/+archive/ubuntu/regolith-stable | Primary repository for Regolith packages |
 | [Regolith Unstable](https://launchpad.net/~kgilmer/+archive/ubuntu/regolith-unstable) | https://launchpad.net/~kgilmer/+archive/ubuntu/regolith-unstable | Pre-release versions of Regolith packages. Not recommended for everyday use of Regolith. |
 
