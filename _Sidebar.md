@@ -6,6 +6,7 @@
 [Getting Started](https://github.com/regolith-linux/regolith-desktop/wiki/Getting-Started)<br>
 [File an Issue](https://github.com/regolith-linux/regolith-desktop/wiki/File-an-Issue)<br>
 [Customize](https://github.com/regolith-linux/regolith-desktop/wiki/Customize)<br>
+[Roadmap](https://github.com/regolith-linux/regolith-desktop/wiki/Roadmap)<br>
 [Troubleshooting](https://github.com/regolith-linux/regolith-desktop/wiki/Troubleshooting)<br>
 
 **Tutorials:**<br>
