@@ -28,7 +28,7 @@ Regolith is a set of Ubuntu packages distributed via two "Private Package Reposi
 
 ## Configuration
 
-Colors and fonts can be changed in Regolith by updating your Xresource values.  The primary Xresources file that Regolith uses is `/etc/regolith/styles/root`.  To customize them, copy that file to `~/.Xresources-regolith`.  After logging back in your new settings should take effect.
+Colors and fonts can be changed in Regolith by updating your Xresource values.  The primary Xresources file that Regolith uses is `/etc/regolith/styles/root`.  To customize them, copy that file to `~/.Xresources-regolith`.  After logging back in your new settings should take effect.  See the [customization page](https://github.com/regolith-linux/regolith-desktop/wiki/Customize) for complete details.
 
 ### Colors
 
