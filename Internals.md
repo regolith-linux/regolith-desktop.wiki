@@ -24,28 +24,6 @@ Regolith is a set of Ubuntu packages distributed via two "Private Package Reposi
 | [Regolith Stable](https://launchpad.net/~kgilmer/+archive/ubuntu/regolith-stable) | https://launchpad.net/~kgilmer/+archive/ubuntu/regolith-stable | Primary repository for Regolith packages |
 | [Regolith Unstable](https://launchpad.net/~kgilmer/+archive/ubuntu/regolith-unstable) | https://launchpad.net/~kgilmer/+archive/ubuntu/regolith-unstable | Pre-release versions of Regolith packages. Not recommended for everyday use of Regolith. |
 
-# Hacking
-
-## Configuration
-
-Colors and fonts can be changed in Regolith by updating your Xresource values.  The primary Xresources file that Regolith uses is `/etc/regolith/styles/root`.  To customize them, copy that file to `~/.Xresources-regolith`.  After logging back in your new settings should take effect.  See the [customization page](https://github.com/regolith-linux/regolith-desktop/wiki/Customize) for complete details.
-
-### Colors
-
-Color values can be selected by toggling the `#includes` in your Regolith Xresources file.  Lines in Xresources are commented if `!` is the first character of the line.
-
-
-## Package Changes
-
-| Function | Component | Configuration File | Package |
-|----------|-----------|--------------------|---------|
-|Desktop Bar|i3-bar|`~/.config/regolith/i3/config`|regolith-i3|
-|System Status Indicators|i3xrocks|`~/.config/regolith/i3xrocks/config`|regolith-i3xrocks|
-|Window Manager|i3-wm|`~/.config/regolith/i3/config`|regolith-i3|
-|App Launcher|Rofi|`/etc/rofi.conf`|regolith-rofi-config|
-|System Keybindings|i3-wm|`~/.config/regolith/i3/config`|regolith-i3|
-|Keybinding Guide|Conky|`/etc/xdg/conky/config`|regolith-conky-config|
-
 ## Packaging
 
 All deployable aspects of Regolith Linux are expressed via debian packages.  These packages are available in source form on the [Regolith Linux Github project](https://github.com/regolith-linux).  Creating packages is not necessary to change the look and feel of Regolith, however there are advantages to packaging changes.  More easily sharing changes, ability to have a common configuration across machines, automatic updates, and a clean versioning strategy are all advantages to using a packaging system.
