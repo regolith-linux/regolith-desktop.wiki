@@ -2,7 +2,7 @@ The default Regolith i3bar configuration uses fontawesome icons to display icons
 
 1. Install the style package, which also installs the required font files:
 `$ sudo apt install regolith-styles-typeface-materialdesign`
-2. Create custom copies of the necessary style files (If you've already done this before, skip ahead):
+2. Create a copy of the Regolith Xresource file (If you've already done this before, skip ahead):
 `$ cp /etc/regolith/styles/root ~/.Xresources-regolith`
 3. Edit `~/.Xresources-regolith` to reference the new typeface file.  Comment out this line, by prepending a `!` character:
 `!#include "/etc/regolith/styles/typeface-sourcecodepro"`
