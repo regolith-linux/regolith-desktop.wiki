@@ -5,6 +5,7 @@ The default Regolith i3bar configuration uses fontawesome icons to display icons
 2. Create a copy of the Regolith Xresource file (If you've already done this before, skip ahead):
 `$ cp /etc/regolith/styles/root ~/.Xresources-regolith`
 3. Edit `~/.Xresources-regolith` to reference the new typeface file.  Comment out this line, by prepending a `!` character:
+
 `!#include "/etc/regolith/styles/typeface-sourcecodepro"`
 4. Add a line to reference the Material Design resource file:
 `#include "/etc/regolith/styles/typeface-sourcecodepro-materialdesign"`
