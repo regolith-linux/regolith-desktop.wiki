@@ -1,7 +1,6 @@
 The default Regolith i3bar configuration uses fontawesome icons to display icons.  It's possible to change them to whatever you like. Here we'll be updating using an optional package provided by the Regolith repositories that provide style definitions to swap fontawesome for material design icons.
 
-1. Install the style package, which also installs the required font files:
-`$ sudo apt install regolith-styles-typeface-materialdesign`
+1. Install the style package, which also installs the required font files:<br/>`$ sudo apt install regolith-styles-typeface-materialdesign`
 2. Create a copy of the Regolith Xresource file (If you've already done this before, skip ahead):
 `$ cp /etc/regolith/styles/root ~/.Xresources-regolith`
 3. Edit `~/.Xresources-regolith` to reference the new typeface file.  Comment out this line, by prepending a `!` character:
