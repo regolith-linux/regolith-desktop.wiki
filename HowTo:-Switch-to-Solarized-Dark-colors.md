@@ -13,3 +13,5 @@ And remove the comment (`!` as first character) on the following lines:
 #include "/etc/regolith/styles/color-solarized-dark"
 ```
 4. Save the file, log out and back in and Regolith should be Solarized.
+
+![Regolith Solarized](https://github.com/regolith-linux/regolith-linux.github.io/blob/master/assets/regolith-solarized.png)
