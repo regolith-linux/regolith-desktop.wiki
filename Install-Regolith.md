@@ -15,7 +15,7 @@ From your existing Ubuntu 18.04 (Bionic) or 19.04 (Disco) system, perform the fo
 3. Some packages will be installed.  When this completes, reboot.
 4. At the login screen, select the "gear" (⚙️) icon and select `Regolith` from the list, and then login.
 
-<sub>If you encounter errors, please refer to the [troubleshooting page](https://regolith-linux.org/troubleshooting.html) for help.</sub>
+<sub>If you encounter errors, please refer to the [troubleshooting page](https://github.com/regolith-linux/regolith-desktop/wiki/Troubleshooting) for help.</sub>
 
 ## Upgrading Regolith
 
