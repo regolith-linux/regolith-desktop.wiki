@@ -30,12 +30,12 @@ Now you can edit `~/.Xresources-regolith`.  To see your changes, log back in to 
 ### i3xrocks (i3blocks)
 Edit your i3 configuration file, changing this line:
 ```
-  status_command i3xrocks -c /etc/regolith/i3xrocks/config
+set $i3xrocks_config /etc/regolith/i3xrocks/config
 ```
 
 To:
 ```
-  status_command i3xrocks -c ~/.config/regolith/i3xrocks/config
+set $i3xrocks_config ~/.config/regolith/i3xrocks/config
 ```
 
 And now copy the file there:
