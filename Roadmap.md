@@ -14,7 +14,12 @@ The [Regolith Linux Announcements mailing list](https://www.freelists.org/list/r
 |Reduce ISO size|Platform|packaging, testing|Low|Medium|
 |Regolith DE on Debian|Platform|packaging|Medium|Low|
 |Regolith DE on Fedora|Platform|packaging|High|Low|
-|FTUE for tiling wm newbs|Usability|prgramming, UI design|High|High|
+|FTUE for tiling wm newbs|Usability|programming, UI design|High|High|
+|Transition Animations in Bar|Usability|programming, UI Design|High|Medium|
+|Custom Compositor|Usability|programming|Medium|Medium|
+|Custom Notification frontend|Usability|programming|Medium|Medium|
+|Control visual presentation during start/shutdown of X session|Usability|programming, UI design|High|Low|
+|Theme management from UI|Platform|programming|Medium|Medium|
 
 ### Future Themes
 
