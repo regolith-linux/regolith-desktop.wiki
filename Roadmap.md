@@ -4,15 +4,17 @@ The [Regolith Linux Announcements mailing list](https://www.freelists.org/list/r
 
 |Item|Category|Required Expertise|Estimated Effort|Estimated Impact|
 |----|--------|------------------|----------------|----------------|
-|a|b|c|d|e|
-
-### Active Development Tasks
-
-* Adding i3-snapshot to save/restore window layout. 
-* Adding ARM platform support. [Issue](https://github.com/regolith-linux/regolith-desktop/issues/34)
-* Package i3-gaps 4.17.
-* Adding a Regolith page to `gnome-initial-setup`.
-* Adding more branding to the ISO release, such as boot up animations and gdm3 customizations.
+|Install Settings|Usability|gnome programming, UI design|Medium|Medium|
+|ARM support|Platform|packaging|Low|Low|
+|i3-snapshot|Usability|C++ programming|Low|Low|
+|i3-gaps 4.17|Packaging|packaging|Low|Low|
+|Control panel settings|Usability|gnome programming|High|High|
+|Distro Branding|Design|UI design, packaging, programming|Medium|Medium|
+|Low profile bar|Usability|UI design, programming|High|High|
+|Reduce ISO size|Platform|packaging, testing|Low|Medium|
+|Regolith DE on Debian|Platform|packaging|Medium|Low|
+|Regolith DE on Fedora|Platform|packaging|High|Low|
+|FTUE for tiling wm newbs|Usability|prgramming, UI design|High|High|
 
 ### Future Themes
 
