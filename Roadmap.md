@@ -2,6 +2,10 @@ The [Regolith Linux Announcements mailing list](https://www.freelists.org/list/r
 
 ## [Roadmap](#roadmap)  
 
+|Item|Category|Required Expertise|Estimated Effort|Estimated Impact|
+|----|--------|------------------|----------------|----------------|
+|a|b|c|d|e|
+
 ### Active Development Tasks
 
 * Adding i3-snapshot to save/restore window layout. 
