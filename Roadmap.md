@@ -21,12 +21,4 @@ The [Regolith Linux Announcements mailing list](https://www.freelists.org/list/r
 |Control visual presentation during start/shutdown of X session|Usability|programming, UI design|High|Low|
 |Theme management from UI|Platform|programming|Medium|Medium|
 
-### Future Themes
-
-* Further reducing the static visual footprint of the Regolith environment.
-* Reducing the size of Regolith Linux's LiveCD image.
-* Depend on vanilla packages for all core components, and apply customizations seperately. 
-* Porting the Regolith Desktop Environment to Debian and Fedora.
-* Rethink the first-time user experience. Focus on users not readily familiar with tiling window managers.
-
 Also, have a look at the [issues in Regolith Desktop](https://github.com/regolith-linux/regolith-desktop/issues) to see what bugs are being worked on and discussed.
