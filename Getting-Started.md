@@ -1,6 +1,6 @@
 ## Key Bindings
 
-Regolith is designed primarily for keyboard interaction (although you can use the mouse if you prefer).  The first time you log into a Regolith session, you'll see a listing of the most useful key bindings on the right-hand side of the screen.  This helper will not appear by default on subsequent logins, but you can view them at any time with the `⊞ Win`-`?` sequence while on an empty workspace.  A full list of keybindings is [available here]({% link keybindings.md %}).
+Regolith is designed primarily for keyboard interaction (although you can use the mouse if you prefer).  The first time you log into a Regolith session, you'll see a listing of the most useful key bindings on the right-hand side of the screen.  This helper will not appear by default on subsequent logins, but you can view them at any time with the `⊞ Win`-`?` sequence while on an empty workspace.  A full list of keybindings is [available here](https://github.com/regolith-linux/regolith-desktop/wiki/Keybindings).
 
 ## Launching Programs
 
