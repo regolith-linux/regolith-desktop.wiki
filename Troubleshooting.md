@@ -57,6 +57,13 @@ If `add-apt-repository` is not installed, you may have to install `software-prop
 
 # Usage
 
+## [Delete key does not work in default terminal](#st-delete)
+
+Some users report issues with the Delete key in `st`.  In [an issue](https://github.com/regolith-linux/regolith-desktop/issues/168#issuecomment-557056994), @Filip-K uncovered the [the root-cause](https://git.suckless.org/st/file/FAQ.html#l25) and a fix:
+```
+... If you want to stick with st, the cleanest persistent solution might be to cp /etc/inputrc ~/.inputrc and uncomment set enable-keypad on there.
+```
+
 ## [Keybinding to toggle horizontal/vertical window layout doesn't work.](#layout-keybinding)
 
 The keybinding `⊞ Win`-`backspace` toggles the layout mode for the current workspace, and will change the layout for the __next__ window opened on that workspace.  Toggling the layout by itself will not change anything on screen, but will effect how the next window is added to the workspace.
