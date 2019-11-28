@@ -59,3 +59,4 @@ exec --no-startup-id $HOME/.config/polybar/launch.sh
 ```
 
 8. Log out and back in to have i3 pick up your newly staged i3 config file and see Polybar loaded:
+![Regolith with Polybar Screenshot](https://regolith-linux.org/assets/howto-polybar.png)
