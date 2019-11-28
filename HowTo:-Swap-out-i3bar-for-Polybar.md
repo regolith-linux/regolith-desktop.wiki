@@ -1,4 +1,4 @@
-[Polybar](https://github.com/polybar/polybar) is a popular and feature-rich bar component that is frequently used with i3.  For those looking for more visual flare and features than what is provided by default with [i3bar](https://i3wm.org/i3bar/), Polybar provides a compelling alternative.  Polybar can be compiled from source or installed via the Speed Ricer PPA.  This howto will use the latter as it's a lot simpler.
+[Polybar](https://github.com/polybar/polybar) is a popular and feature-rich bar component that is frequently used with i3.  For those looking for more visual flare and features than what is provided by default with [i3bar](https://i3wm.org/i3bar/), Polybar provides a compelling alternative.  Polybar can be compiled from source or installed via the Speed Ricer PPA.  This howto will use the latter as it requires fewer steps.
 
 1. Install the package:
 ```bash
