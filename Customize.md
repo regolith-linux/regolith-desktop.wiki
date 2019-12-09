@@ -13,7 +13,7 @@ $ cp /etc/regolith/i3/config ~/.config/regolith/i3/
 
 2. Edit your user copy to change the default mapping of the `$mod` variable.  Do this by editing `~/.config/regolith/i3/config` and changing `set $mod Mod4` to `set $mod Mod1`.
 
-3. Restart i3.  This step is required only in the case that you wish i3 to load a new config file.  If you've already done the copy operation in step #1 in the past, simply reloading i3 interactively should suffice.
+3. Restart i3.  This step is required only in the case that you wish i3 to load a new config file.  If you've already done the copy operation in step #1 in the past, simply reloading i3 interactively with should suffice: `i3 reload` 
 
 ### Xresources Example
 
@@ -29,7 +29,7 @@ $ cp /etc/regolith/styles/typeface-ubuntu ~/.Xresources.d/typeface-ubuntu
 
 2. Modify the root file to refer to our user copy of `typeface-ubuntu` by editing `~/.Xresources-regolith` and updating the path of `typeface-ubuntu` to point to our user copy.  The edit should be to set to `#include ".Xresources.d/typeface-ubuntu"`.
 
-3. Log out and back in to see changes take effect.  Alternatively, you can manually load the updated files with `xrdb` and then reload i3 interactively: `xrdb -merge ~/.Xresources-regolith`.
+3. Log out and back in to see changes take effect.  Alternatively, you can manually load the updated files with `xrdb` and then reload i3 interactively: `xrdb -merge ~/.Xresources-regolith && i3 reload`.
 
 # Configuring Xresources
 
@@ -110,11 +110,11 @@ Now edit `~/.Xresources.d/color-mything` and change the color definitions howeve
 
 ### Refreshing the UI
 
-Currently, you must log out and back in to see changes to your Xresources, or you can perform these steps:
+Currently, you must log out and back in to see changes to your Xresources, or you can merge your settings and reload i3:
 ```
-$ xrdb -merge ~/.Xresources-regolith
+$ xrdb -merge ~/.Xresources-regolith && reload i3
 ```
-Now reload i3 and your updates should be visible.
+Now your updates should be visible.
 
 # [Quick Steps](#quick-steps)
 
@@ -127,7 +127,7 @@ $ cp /etc/regolith/styles/root ~/.Xresources-regolith
 
 1. Edit `~/.Xresources-regolith`, add a `!` to the line `#include ".Xresources.d/color-solarized-dark"` and uncomment one of the other lines in the same section, say gruvbox by removing the `!` at the beginning of the line: `#include ".Xresources.d/color-gruvbox"`.
 2. Run `xrdb -merge ~/.Xresources-regolith`.
-3. Reload i3.
+3. Reload i3: `i3 reload`.
 
 ## Change Gnome Theme
 
@@ -151,7 +151,7 @@ $ cp /etc/regolith/styles/root ~/.Xresources-regolith
 #include ".Xresources.d/color-sunday"
 ```
 3. Run `xrdb -merge ~/.Xresources-regolith`.
-4. Reload i3.
+4. Reload i3: `i3 reload` 
 
 # [Config Files](#config-files)
 
