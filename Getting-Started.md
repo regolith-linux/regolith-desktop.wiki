@@ -83,7 +83,7 @@ A transient window overlay at the top right of the screen shows notifications fr
 ### Keybinding Helper
 
 Upon first login, a cheat-sheet of keybindings is launched on the right side of the screen.  Subsequent logins do not show the shortcuts, but they can be viewed on the desktop with the `⊞
-Win`-`?` key sequence.
+Win`-`shift`-`?` key sequence.
 
 ## [Customizing Regolith](#copy-configs)
 
