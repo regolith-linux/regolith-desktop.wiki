@@ -112,7 +112,7 @@ Now edit `~/.Xresources.d/color-mything` and change the color definitions howeve
 
 Currently, you must log out and back in to see changes to your Xresources, or you can merge your settings and reload i3:
 ```
-$ xrdb -merge ~/.Xresources-regolith && reload i3
+$ xrdb -merge ~/.Xresources-regolith && i3 reload
 ```
 Now your updates should be visible.
 
