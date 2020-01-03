@@ -35,7 +35,7 @@ $ cp /etc/regolith/styles/typeface-ubuntu ~/.Xresources.d/typeface-ubuntu
 
 <sub>_See [quick steps](#quick-steps) below for just making changes quickly, or read this to get an understanding of how configuration works in Regolith._</sub>
 
-Regolith Linux utilizes the [Xresource facility](https://en.wikipedia.org/wiki/X_resources#Location_and_use) to define colors, fonts, and themes.  These resources live can be customized in your home directory, and are designed to be easy to understand, modify, and reset.  The default Regolith Xresources file is at `/etc/regolith/styles/root` and to customize, copy it to `~/.Xresources-regolith`.  Here's what that file looks like:
+Regolith Linux utilizes the [Xresource facility](https://en.wikipedia.org/wiki/X_resources#Location_and_use) to define colors, fonts, and themes.  These resources can be customized and live in your home directory. They are designed to be easy to understand, modify, and reset.  The default Regolith Xresources file is at `/etc/regolith/styles/root` and to customize, copy it to `~/.Xresources-regolith`.  Here's what that file looks like:
 ```
 ! This is the Regolith root-level Xresources file.
 !
