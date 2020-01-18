@@ -164,6 +164,6 @@ Prior to August 2019, Regolith did not have a consistent way of updating theme i
 | **Rofi** [(source)](https://github.com/regolith-linux/regolith-rofi-config/blob/master/regolith-theme.rasi) | hard-coded in i3 config | Defined in Xresources | `/etc/regolith/rofi/regolith-theme.rasi` | Defined in `/etc/regolith/styles/rofi` |
 | **Conky** [(source)](https://github.com/regolith-linux/regolith-conky-config/blob/master/conky.config) | `/etc/xdg/conky/config` | `/etc/xdg/conky/config` | `/etc/regolith/conky/config` |
 | **i3blocks** | `~/.config/i3-regolith/i3blocks.conf` | Deprecated | |
-| **i3xrocks** [(source)](https://github.com/regolith-linux/regolith-i3xrocks-config/blob/master/i3xrocks.conf) | Not Used | `~/.config/i3-regolith/i3xrocks.conf` | `/etc/regolith/i3xrocks/config` | User defined, in i3 config.
+| **i3xrocks** [(source)](https://github.com/regolith-linux/regolith-i3xrocks-config/blob/master/config) | Not Used | `~/.config/i3-regolith/i3xrocks.conf` | `/etc/regolith/i3xrocks/config` | User defined, in i3 config.
 | **compton** [(source)](https://github.com/regolith-linux/regolith-compton-config/blob/master/config) | | | `/etc/regolith/compton/config` | User defined, in i3 config.
 
