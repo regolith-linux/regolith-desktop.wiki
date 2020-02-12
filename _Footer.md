@@ -1,0 +1,1 @@
+**Since most of this wiki content was created, a new site for Regolith was created. This wiki content was written for Regolith 1.2 but most of it still applies to 1.3. However, it is suggested to first check if the information you are looking for [is here](https://regolith-linux.org/docs).**
