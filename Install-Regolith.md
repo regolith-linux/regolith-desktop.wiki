@@ -27,6 +27,6 @@ If Regolith is not for you, simply follow these steps to remove it from your sys
 
 1. Log out of the Regolith session and into the default Ubuntu session.
 2. Open a terminal and run: <br/>`sudo apt remove regolith-desktop regolith-st && sudo apt autoremove` 
-3. Now remove the PPA:  <br/>`sudo add-apt-repository --remove ppa:kgilmer/regolith-stable`
+3. Now remove the PPA:  <br/>`sudo add-apt-repository --remove ppa:regolith-linux/release`
 4. To restore your GNOME settings, run: <br/>`source ~/.regolith-gnome-backup`
 5. You can safely delete `~/.config/regolith`.
