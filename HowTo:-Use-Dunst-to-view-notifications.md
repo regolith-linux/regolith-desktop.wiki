@@ -37,3 +37,17 @@ $ notify-send "this is a test"
 ```
 
 You'll notice that the default look of `dunst` is pretty basic.  Have a look at your dunst configuration file at `~/.config/dunst/dunstrc` to make changes.
+
+To integrate Dunst with Rofi, you have to modify the following line to dunstrc. This will allow you to use the shortcut ctrl+shift+period to trigger actions.
+
+```
+# dmenu path.
+- dmenu = /usr/bin/dmenu -p dunst:
++ dmenu = /usr/bin/rofi -dmenu -p dunst:
+```
+
+You can test this by sending a url with notify-send
+
+```
+notify-send "www.google.es"
+```
