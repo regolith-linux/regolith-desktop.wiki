@@ -13,7 +13,6 @@
 |Focused Window Float Toggle|`⊞ Win`-`Shift`-`F`|
 |Increase or Decrease Window Gaps|`⊞ Win`-`+` and `-`|
 |Toggle Keybinding Helper|`⊞ Win`-`Shift`-`?`|
-|Focused Window Floating Toggle|`⊞ Win`-`Shift`-`F`|
 |Move to Workspace 1 - 10|`⊞ Win`-`1 - 0`|
 |Move to Workspace 10 - 19|`⊞ Win`-`Ctrl`-`1 - 9`|
 |Take to Workspace 1 - 10|`⊞ Win`-`Alt`-`1 - 0`|
