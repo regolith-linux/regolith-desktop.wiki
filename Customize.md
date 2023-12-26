@@ -7,8 +7,8 @@ To change the default super key binding in i3 to `alt`~
 1. Copy the default file into the user directory:
 
 ```
-$ mkdir ~/.config/regolith/i3 
-$ cp /etc/regolith/i3/config ~/.config/regolith/i3/
+mkdir ~/.config/regolith/i3 
+cp /etc/regolith/i3/config ~/.config/regolith/i3/
 ```
 
 2. Edit your user copy to change the default mapping of the `$mod` variable.  Do this by editing `~/.config/regolith/i3/config` and changing `set $mod Mod4` to `set $mod Mod1`.
@@ -22,9 +22,9 @@ You may need to copy multiple files depending on what you want to change.  For e
 1. Copy the Xresource files we want to change into the user directory:
 
 ```
-$ cp /etc/regolith/styles/root ~/.Xresources-regolith # You can also use ~/.Xresources if you prefer
-$ mkdir ~/.Xresources.d
-$ cp /etc/regolith/styles/typeface-ubuntu ~/.Xresources.d/typeface-ubuntu
+cp /etc/regolith/styles/root ~/.Xresources-regolith # You can also use ~/.Xresources if you prefer
+mkdir ~/.Xresources.d
+cp /etc/regolith/styles/typeface-ubuntu ~/.Xresources.d/typeface-ubuntu
 ```
 
 2. Modify the root file to refer to our user copy of `typeface-ubuntu` by editing `~/.Xresources-regolith` and updating the path of `typeface-ubuntu` to point to our user copy.  The edit should be to set to `#include ".Xresources.d/typeface-ubuntu"`.
@@ -94,8 +94,8 @@ This same pattern applies to fonts (Xresources that are prefixed with `typeface-
 
 In a similar matter, it is straightforward to add new settings without modifying existing definitions.  For example, to create a new color scheme, simply copy an existing definition:
 ```
-$ mkdir ~/.Xresources.d
-$ cp /etc/regolith/styles/color-solarized-dark ~/.Xresources.d/color-mything
+mkdir ~/.Xresources.d
+cp /etc/regolith/styles/color-solarized-dark ~/.Xresources.d/color-mything
 ```
 
 Now edit `~/.Xresources.d/color-mything` and change the color definitions however you like.  To add them to the Xresources, change the root file to include your new file:
@@ -112,7 +112,7 @@ Now edit `~/.Xresources.d/color-mything` and change the color definitions howeve
 
 Currently, you must log out and back in to see changes to your Xresources, or you can merge your settings and reload i3:
 ```
-$ xrdb -merge ~/.Xresources-regolith && i3 reload
+xrdb -merge ~/.Xresources-regolith && i3 reload
 ```
 Now your updates should be visible.
 
@@ -120,7 +120,7 @@ Now your updates should be visible.
 
 Before making changes, be sure to copy the default Regolith Xresources file to your user directory:
 ```
-$ cp /etc/regolith/styles/root ~/.Xresources-regolith
+cp /etc/regolith/styles/root ~/.Xresources-regolith
 ```
 
 ## Change Color Theme
