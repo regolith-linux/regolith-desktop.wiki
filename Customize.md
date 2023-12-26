@@ -7,11 +7,11 @@ To change the default super key binding in i3 to `alt`~
 1. Copy the default file into the user directory:
 
 ```
-mkdir ~/.config/regolith/i3 
-cp /etc/regolith/i3/config ~/.config/regolith/i3/
+mkdir ~/.config/regolith3/i3 
+cp /etc/regolith/i3/config ~/.config/regolith3/i3/
 ```
 
-2. Edit your user copy to change the default mapping of the `$mod` variable.  Do this by editing `~/.config/regolith/i3/config` and changing `set $mod Mod4` to `set $mod Mod1`.
+2. Edit your user copy to change the default mapping of the `$mod` variable.  Do this by editing `~/.config/regolith3/i3/config` and changing `set $mod Mod4` to `set $mod Mod1`.
 
 3. Restart i3.  This step is required only in the case that you wish i3 to load a new config file.  If you've already done the copy operation in step #1 in the past, simply reloading i3 interactively with should suffice: `i3 reload` 
 
